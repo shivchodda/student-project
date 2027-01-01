@@ -1,1 +1,2 @@
 Skills: HTML, CSS, Git
+Also learning: GitHub
